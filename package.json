@@ -1,6 +1,6 @@
 {
   "name": "tokledger",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Local-first CLI + web ledger for AI coding-agent token usage and API cost. Reads local logs, never uploads them.",
   "keywords": [
     "tokledger",
