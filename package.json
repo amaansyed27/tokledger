@@ -1,0 +1,56 @@
+{
+  "name": "tokledger",
+  "version": "0.1.0",
+  "description": "Local-first CLI + web ledger for AI coding-agent token usage and API cost. Reads local logs, never uploads them.",
+  "keywords": [
+    "tokledger",
+    "tokens",
+    "token-usage",
+    "api-cost",
+    "ai-agents",
+    "cli",
+    "local-first",
+    "claude-code",
+    "codex",
+    "opencode",
+    "gemini-cli",
+    "copilot-cli"
+  ],
+  "type": "module",
+  "bin": {
+    "tokledger": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build:cli": "tsc",
+    "build:web": "vite build",
+    "build": "npm run build:cli && npm run build:web",
+    "dev": "tsx src/cli.ts",
+    "dev:web": "vite",
+    "typecheck": "tsc --noEmit && tsc -p web/tsconfig.json --noEmit",
+    "prepublishOnly": "npm run typecheck && npm run build && npm test",
+    "pretest": "npm run build",
+    "test": "node --test dist/test/*.test.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vite": "^8.4.4"
+  }
+}
