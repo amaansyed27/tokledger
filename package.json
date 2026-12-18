@@ -18,7 +18,15 @@
   ],
   "type": "module",
   "bin": {
-    "tokledger": "./dist/cli.js"
+    "tokledger": "dist/cli.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amaansyed27/tokledger.git"
+  },
+  "homepage": "https://github.com/amaansyed27/tokledger#readme",
+  "bugs": {
+    "url": "https://github.com/amaansyed27/tokledger/issues"
   },
   "files": [
     "dist",
